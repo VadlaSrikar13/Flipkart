@@ -4,197 +4,680 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <title>cdnjs, fantaswam</title>
 
+    <title>Flipkart Style - Srikar</title>
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-    <link rel="stylesheet" href="proj.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f3f6;
+        }
+
+        /* MAIN PAGE */
+        .page {
+            width: 100%;
+            min-height: 100vh;
+        }
+
+        /* TOP HEADER */
+        .line1 {
+            background-color: white;
+            min-height: 60px;
+            display: flex;
+            align-items: center;
+            padding: 5px 30px;
+            gap: 20px;
+        }
+
+        .logo {
+            background-color: #daec1b;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 5px;
+            width: 120px;
+            height: 45px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .logo img {
+            max-width: 90px;
+            max-height: 35px;
+        }
+
+        .logo-2 {
+            display: flex;
+            background-color: #ffe500;
+            justify-content: center;
+            align-items: center;
+            border-radius: 5px;
+            width: 120px;
+            height: 45px;
+            font-weight: bold;
+        }
+
+        .logo-2 img {
+            max-width: 50px;
+            max-height: 35px;
+        }
+
+        .location {
+            margin-left: auto;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+        }
+
+        .location i {
+            color: #2874f0;
+        }
+
+        .select-1 {
+            color: #2874f0;
+            font-weight: bold;
+        }
+
+        /* SEARCH BAR */
+        .search-flex {
+            width: 100%;
+            min-height: 60px;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            padding: 8px 30px;
+            gap: 20px;
+        }
+
+        .search-1 {
+            flex: 1;
+            max-width: 800px;
+            height: 40px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #f0f5ff;
+            display: flex;
+            align-items: center;
+            padding: 0 15px;
+        }
+
+        .search-icon {
+            display: flex;
+            align-items: center;
+            width: 100%;
+            gap: 10px;
+        }
+
+        .search-icon i {
+            color: #2874f0;
+        }
+
+        .text-pla {
+            border: none;
+            outline: none;
+            background: transparent;
+            width: 100%;
+            font-size: 15px;
+        }
+
+        .profile-name1,
+        .profile-name2,
+        .profile-name3 {
+            height: 40px;
+            min-width: 80px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .profile-name1 {
+            background-color: #2874f0;
+            color: white;
+        }
+
+        .profile-name2,
+        .profile-name3 {
+            background-color: white;
+            border: 1px solid #ddd;
+        }
+
+        /* CATEGORY BAR */
+        .line3 {
+            display: flex;
+            width: 100%;
+            min-height: 75px;
+            background-color: white;
+            margin-top: 8px;
+            align-items: center;
+            justify-content: space-around;
+            padding: 10px;
+        }
+
+        .line3 > div {
+            text-align: center;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .line3 i {
+            font-size: 22px;
+            margin-bottom: 5px;
+            color: #2874f0;
+        }
+
+        /* BANNER SECTION */
+        .line4 {
+            display: flex;
+            gap: 10px;
+            padding: 10px;
+            overflow-x: auto;
+        }
+
+        .card {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        /* PRODUCTS */
+        .content {
+            width: calc(100% - 20px);
+            margin: 10px;
+            background-color: #2874f0;
+            border-radius: 10px;
+            padding: 15px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .box1,
+        .box2,
+        .box3,
+        .box4 {
+            height: 300px;
+            background-color: white;
+            border-radius: 10px;
+            padding: 10px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .box1:hover,
+        .box2:hover,
+        .box3:hover,
+        .box4:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+
+        .product-img {
+            width: 100%;
+            height: 210px;
+            object-fit: contain;
+        }
+
+        .hoker {
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 8px;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        /* FOOTER */
+        #footer {
+            width: 100%;
+            background-color: #212121;
+            color: white;
+            margin-top: 10px;
+        }
+
+        #footer_above_div {
+            width: 100%;
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 20px;
+            padding: 40px 30px;
+        }
+
+        .footer_content {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            font-size: 14px;
+        }
+
+        .footer_content h3 {
+            color: #878787;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        #Mail_us {
+            border-left: 1px solid #555;
+            padding-left: 20px;
+        }
+
+        .mail_above {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .mail_below {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            border-top: 1px solid #555;
+            padding-top: 15px;
+        }
+
+        .social_icons_div {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social_icons_div i {
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        .footer_content_copyright {
+            border-top: 1px solid #555;
+            width: 100%;
+            min-height: 70px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #copyright {
+            text-align: center;
+        }
+
+        #copyright p {
+            font-size: 14px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+
+            .location {
+                display: none;
+            }
+
+            .content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            #footer_above_div {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .profile-name2 {
+                display: none;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .line1 {
+                padding: 5px 10px;
+            }
+
+            .logo-2 {
+                display: none;
+            }
+
+            .search-flex {
+                padding: 8px 10px;
+            }
+
+            .profile-name2,
+            .profile-name3 {
+                display: none;
+            }
+
+            .content {
+                grid-template-columns: 1fr;
+            }
+
+            #footer_above_div {
+                grid-template-columns: 1fr;
+            }
+
+            #Mail_us {
+                border-left: none;
+                padding-left: 0;
+            }
+
+            .line3 {
+                overflow-x: auto;
+                gap: 25px;
+                justify-content: flex-start;
+            }
+        }
+    </style>
 </head>
 
 <body>
+
     <div class="page">
+
+        <!-- HEADER -->
         <div class="line1">
-            <div class="logo"><img src="https://rukminim1.flixcart.com/fk-p-flap/52/44/image/d2ecfddf891a3922.png?q=60">
-                Flipkart</div>
 
-            <div class="logo-2"><img
-                    src="https://rukminim1.flixcart.com/fk-p-flap/58/44/image/7ab4040af860941d.png?q=60">travel</div>
+            <div class="logo">
+                <img src="https://rukminim2.flixcart.com/fk-p-flap/92/36/image/31f7e3af490c225f.png?q=60"
+                    alt="Flipkart">
+            </div>
 
-
+            <div class="logo-2">
+                <img src="https://rukminim1.flixcart.com/fk-p-flap/58/44/image/7ab4040af860941d.png?q=60"
+                    alt="Travel">
+                Travel
+            </div>
 
             <div class="location">
                 <i class="fa-solid fa-location-dot"></i>
                 <p>Location not set</p>
                 <p class="select-1">Select delivery location</p>
-
-
             </div>
+
         </div>
 
+        <!-- SEARCH -->
         <div class="search-flex">
+
             <div class="search-1">
+
                 <div class="search-icon">
 
-                    <i class=" fa-solid fa-magnifying-glass"></i>
-                    <input class="text-pla" type="text" placeholder="search for products, brands and more">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input class="text-pla"
+                        type="text"
+                        placeholder="Search for products, brands and more">
+
                 </div>
+
             </div>
 
-            <diV class="profile-name1">login</div>
-            <div class="profile-name2">more</div>
-            <div class="profile-name3">cart</div>
+            <div class="profile-name1">
+                Login
+            </div>
+
+            <div class="profile-name2">
+                More
+            </div>
+
+            <div class="profile-name3">
+                Cart
+            </div>
+
         </div>
+
+        <!-- CATEGORIES -->
         <div class="line3">
-            <div><i class="fa-solid fa-clipboard-question"></i>
-                <div> for you</div>
+
+            <div>
+                <i class="fa-solid fa-clipboard-question"></i>
+                <div>For You</div>
             </div>
-            <div><i class="fa-solid fa-person-dress"></i>
-                <div>dress </div>
+
+            <div>
+                <i class="fa-solid fa-person-dress"></i>
+                <div>Dress</div>
             </div>
-            <div><i class="fa-solid fa-dumbbell"></i>
+
+            <div>
+                <i class="fa-solid fa-shirt"></i>
                 <div>Fashion</div>
             </div>
-            <div><i class="fa-solid fa-mobile"></i>
-                <div>mobiles</div>
-            </div>
-            <div><i class="fa-solid fa-plug"></i>
-                <div>beauty</div>
-            </div>
-            <div><i class="fa-solid fa-laptop"></i>
-                <div>electronics</div>
-            </div>
-        </div>
 
-        <div>
-            <div class="line4">
-                <div class="card">
-                    <img src="https://rukminim1.flixcart.com/fk-p-flap/3200/1560/image/5205a8d6a461392a.jpg?q=60"
-                        height="200px" width="350px">
-                </div>
-
-
-                <div class="card2">
-                    <img src="https://rukminim1.flixcart.com/fk-p-flap/3200/1560/image/052ab1594c9c31a3.jpg?q=60"
-                        height="200px" width="350px">
-                </div>
-                <div class="card3">
-                    <img src="https://rukminim2.flixcart.com/fk-p-flap/3200/1560/image/a2988d54d9d099a5.png?q=60"
-                        height="200px" width="350px">
-                </div>
-                <div class="card4">
-
-                    <img src="https://rukminim1.flixcart.com/fk-p-flap/3200/1560/image/5c77ae68093ec02c.jpg?q=60"
-                        height="200px" width="350px">
-                </div>
-            </div>
             <div>
-                <div class = "content">
-                    <div class="box1"><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/shopsy-jean/d/o/d/28-sh-i6-southee-original-imahehwapyxzjbya.jpeg?q=70" id="srikar">
-                        <div class="hoker">Hoker
-                    </div>
-                    <div class="box2"><img src="https://rukminim2.flixcart.com/image/612/612/xif0q/remote-control-toy/j/6/q/rc-defender-car-2-crazinos-original-imahnyg7n5vfjyfs.jpeg?q=70" id="srikar1">
-                        <div class="hoker1">Remote Control Toy<br>
-                            <p>Rs. 499</p>
-                        </div>
-                    </div> 
-                    <div class="box3"></div>
-                    <div class="box4"></div>
-                </div>
-                <div class="line-last">
-                    <div>
-                        <footer class="footer" id="footer">
-                            <div class="footer_above" id="footer_above_div">
-                                <div class="footer_content" id="about">
-                                    <div>
-                                        <h3>About </h3>
-                                    </div>
-                                    <div>Contact Us</div>
-                                    <div>About Us</div>
-                                    <div>Careers</div>
-                                    <div>Flipkart Stories</div>
-                                    <div>Press</div>
-                                    <div>Corporate Information</div>
-                                </div>
-                                <div class="footer_content" id="group_companies">
-                                    <div>
-                                        <h3>GROUP COMPANIES</h3>
-                                    </div>
-                                    <div>Myntra</div>
-                                    <div>cleartrip</div>
-                                    <div>shopsy</div>
-
-                                </div>
-                                <div class="footer_content" id="help">
-                                    <div>
-                                        <h3>HELP</h3>
-                                    </div>
-                                    <div>Payments</div>
-                                    <div>Shipping</div>
-                                    <div>Returns & Refunds</div>
-                                    <div>FAQ</div>
-                                </div>
-                                <div class="footer_content" id="consumer_policy">
-                                    <div>
-                                        <h3>CONSUMER POLICY</h3>
-                                    </div>
-                                    <div>Cancellation & Returns</div>
-                                    <div>Terms Of Service</div>
-                                    <div>Returns & Refunds</div>
-                                    <div>EPR</div>
-                                    <div>FSSAI Food Safety Connect</div>
-                                </div>
-                                <div class="footer_content" id="Mail_us">
-                                    <div class="mail_above">
-                                        <div>
-                                            <h3>MAIL US</h3>
-                                        </div>
-                                        <div>
-                                            <p>Buildngs Alyssa, Begonia &
-                                                Clove Embassy Tech Vi"age,
-                                                Outer Ring Road, Devarabeesanaha"i Vilager
-                                                Bengaluru. 560103.
-                                                Kunataka. India</p>
-                                        </div>
-                                    </div>
-                                    <div class="mail_below">
-                                        <div>
-                                            <h3>SOCIAL </h3>
-                                        </div>
-                                        <div class="social_icons_div">
-                                            <div> <i class="fa-brands fa-facebook-f" class="social_icons"
-                                                    id="facebook"></i>
-                                            </div>
-                                            <div><i class="fa-brands fa-instagram" class="social_icons"
-                                                    id="instagram"></i>
-                                            </div>
-                                            <div><i class="fa-brands fa-x-twitter" class="social_icons"
-                                                    id="twitter"></i>
-                                            </div>
-                                            <div><i class="fa-brands fa-youtube" class="social_icons" id="youtube"></i>
-                                            </div>
-                                        </div>
-                                    </div>
-
-
-
-                                </div>
-                                <div class="footer_content_copyright">
-                                    <div id="copyright">
-                                        <p>All Rights Reserved | &copy; Srikar</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </footer>
-
-                    </div>
-                </div>
+                <i class="fa-solid fa-mobile"></i>
+                <div>Mobiles</div>
             </div>
+
+            <div>
+                <i class="fa-solid fa-plug"></i>
+                <div>Beauty</div>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-laptop"></i>
+                <div>Electronics</div>
+            </div>
+
         </div>
+
+        <!-- BANNERS -->
+        <div class="line4">
+
+            <div class="card">
+                <img src="https://rukminim1.flixcart.com/fk-p-flap/3200/1560/image/5205a8d6a461392a.jpg?q=60"
+                    alt="Banner 1">
+            </div>
+
+            <div class="card">
+                <img src="https://rukminim1.flixcart.com/fk-p-flap/3200/1560/image/052ab1594c9c31a3.jpg?q=60"
+                    alt="Banner 2">
+            </div>
+
+            <div class="card">
+                <img src="https://rukminim2.flixcart.com/fk-p-flap/3200/1560/image/a2988d54d9d099a5.png?q=60"
+                    alt="Banner 3">
+            </div>
+
+            <div class="card">
+                <img src="https://rukminim1.flixcart.com/fk-p-flap/3200/1560/image/5c77ae68093ec02c.jpg?q=60"
+                    alt="Banner 4">
+            </div>
+
+        </div>
+
+        <!-- PRODUCTS -->
+        <div class="content">
+
+            <div class="box1">
+
+                <img class="product-img"
+                    src="https://rukminim2.flixcart.com/image/612/612/xif0q/shopsy-jean/d/o/d/28-sh-i6-southee-original-imahehwapyxzjbya.jpeg?q=70"
+                    alt="Hoker">
+
+                <div class="hoker">
+                    Hoker
+                </div>
+
+                <div class="price">
+                    ₹499
+                </div>
+
+            </div>
+
+
+            <div class="box2">
+
+                <img class="product-img"
+                    src="https://rukminim2.flixcart.com/image/612/612/xif0q/remote-control-toy/j/6/q/rc-defender-car-2-crazinos-original-imahnyg7n5vfjyfs.jpeg?q=70"
+                    alt="Remote Control Toy">
+
+                <div class="hoker">
+                    Remote Control Toy
+                </div>
+
+                <div class="price">
+                    ₹499
+                </div>
+
+            </div>
+
+
+            <div class="box3">
+
+                <img class="product-img"
+                    src="https://rukminim2.flixcart.com/image/612/612/xif0q/mixer-grinder-juicer/v/1/t/neo-flipkart-smartbuy-original-imahhqcctm7dntt2.jpeg?q=70"
+                    alt="Electronics">
+                <div class="hoker">
+                    Electronics
+                </div>
+
+                <div class="price">
+
+                    Starting ₹999
+                </div>
+
+            </div>
+
+
+            <div class="box4">
+                <img class = "product-img" src="https://rukminim2.flixcart.com/image/612/612/xif0q/shirt/f/u/n/m-lafr-solbiza-original-imahzm47whzbsshh.jpeg?q=70" alt="price">
+
+                <div class="hoker">
+                    Fashion
+                </div>
+
+                <div class="price">
+                    Starting ₹399
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER -->
+        <footer id="footer">
+
+            <div id="footer_above_div">
+
+                <div class="footer_content" id="about">
+
+                    <h3>ABOUT</h3>
+                    <div>Contact Us</div>
+                    <div>About Us</div>
+                    <div>Careers</div>
+                    <div>Flipkart Stories</div>
+                    <div>Press</div>
+                    <div>Corporate Information</div>
+
+                </div>
+
+
+                <div class="footer_content" id="group_companies">
+
+                    <h3>GROUP COMPANIES</h3>
+                    <div>Myntra</div>
+                    <div>Cleartrip</div>
+                    <div>Shopsy</div>
+
+                </div>
+
+
+                <div class="footer_content" id="help">
+
+                    <h3>HELP</h3>
+                    <div>Payments</div>
+                    <div>Shipping</div>
+                    <div>Returns & Refunds</div>
+                    <div>FAQ</div>
+
+                </div>
+
+
+                <div class="footer_content" id="consumer_policy">
+
+                    <h3>CONSUMER POLICY</h3>
+                    <div>Cancellation & Returns</div>
+                    <div>Terms Of Service</div>
+                    <div>Returns & Refunds</div>
+                    <div>EPR</div>
+                    <div>FSSAI Food Safety Connect</div>
+
+                </div>
+
+
+                <div class="footer_content" id="Mail_us">
+
+                    <div class="mail_above">
+
+                        <h3>MAIL US</h3>
+
+                        <p>
+                            Buildings Alyssa, Begonia & Clove Embassy Tech Village,
+                            Outer Ring Road, Bengaluru, Karnataka, India.
+                        </p>
+
+                    </div>
+
+
+                    <div class="mail_below">
+
+                        <h3>SOCIAL</h3>
+
+                        <div class="social_icons_div">
+
+                            <i class="fa-brands fa-facebook-f"></i>
+
+                            <i class="fa-brands fa-instagram"></i>
+
+                            <i class="fa-brands fa-x-twitter"></i>
+
+                            <i class="fa-brands fa-youtube"></i>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer_content_copyright">
+
+                <div id="copyright">
+
+                    <p>
+                        All Rights Reserved | © Srikar
+                    </p>
+
+                </div>
+
+            </div>
+
+        </footer>
+
     </div>
-    </div>
-    </div>
-    </div>
+
 </body>
 
 </html>
